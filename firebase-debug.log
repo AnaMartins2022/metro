@@ -1,0 +1,252 @@
+[debug] [2025-11-05T21:22:42.538Z] ----------------------------------------------------------------------
+[debug] [2025-11-05T21:22:42.540Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\anaal\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-11-05T21:22:42.540Z] CLI Version:   14.23.0
+[debug] [2025-11-05T21:22:42.540Z] Platform:      win32
+[debug] [2025-11-05T21:22:42.541Z] Node Version:  v22.19.0
+[debug] [2025-11-05T21:22:42.541Z] Time:          Wed Nov 05 2025 21:22:42 GMT+0000 (Hora padrão da Europa Ocidental)
+[debug] [2025-11-05T21:22:42.541Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\pages
+
+Before we get started, keep in mind:
+
+  * You are currently outside your home directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-11-05T21:24:08.012Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-05T21:24:08.013Z] > authorizing via signed-in user (anaalexandremartins@gmail.com)
+[debug] [2025-11-05T21:24:08.015Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:24:08.015Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:24:08.026Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=100
+[debug] [2025-11-05T21:24:08.587Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2025-11-05T21:24:08.587Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[info] 
+=== Dataconnect Setup
+[debug] [2025-11-05T21:24:56.693Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:24:56.693Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:24:56.693Z] >>> [apiv2][query] GET https://cloudbilling.googleapis.com/v1/projects/metrodoporto-989e2/billingInfo [none]
+[debug] [2025-11-05T21:24:57.239Z] <<< [apiv2][status] GET https://cloudbilling.googleapis.com/v1/projects/metrodoporto-989e2/billingInfo 200
+[debug] [2025-11-05T21:24:57.239Z] <<< [apiv2][body] GET https://cloudbilling.googleapis.com/v1/projects/metrodoporto-989e2/billingInfo {"name":"projects/metrodoporto-989e2/billingInfo","projectId":"metrodoporto-989e2","billingAccountName":"","billingEnabled":false}
+[info] i  dataconnect: ensuring required API firebasedataconnect.googleapis.com is enabled... 
+[debug] [2025-11-05T21:24:57.241Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:24:57.241Z] Checked if tokens are valid: true, expires at: 1762381272742
+[info] i  dataconnect: ensuring required API sqladmin.googleapis.com is enabled... 
+[debug] [2025-11-05T21:24:57.243Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:24:57.243Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:24:57.243Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-11-05T21:24:57.243Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/metrodoporto-989e2
+[debug] [2025-11-05T21:24:57.245Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/sqladmin.googleapis.com [none]
+[debug] [2025-11-05T21:24:57.245Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/sqladmin.googleapis.com x-goog-quota-user=projects/metrodoporto-989e2
+[debug] [2025-11-05T21:24:58.108Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firebasedataconnect.googleapis.com 200
+[debug] [2025-11-05T21:24:58.108Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firebasedataconnect.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API firebasedataconnect.googleapis.com. Enabling now... 
+[debug] [2025-11-05T21:24:58.110Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:24:58.110Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:24:58.110Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firebasedataconnect.googleapis.com:enable [none]
+[debug] [2025-11-05T21:24:58.111Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firebasedataconnect.googleapis.com:enable x-goog-quota-user=projects/metrodoporto-989e2
+[debug] [2025-11-05T21:24:58.160Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/sqladmin.googleapis.com 200
+[debug] [2025-11-05T21:24:58.160Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/sqladmin.googleapis.com [omitted]
+[warn] !  dataconnect: missing required API sqladmin.googleapis.com. Enabling now... 
+[debug] [2025-11-05T21:24:58.161Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:24:58.161Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:24:58.162Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/sqladmin.googleapis.com:enable [none]
+[debug] [2025-11-05T21:24:58.162Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/sqladmin.googleapis.com:enable x-goog-quota-user=projects/metrodoporto-989e2
+[debug] [2025-11-05T21:24:59.193Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firebasedataconnect.googleapis.com:enable 200
+[debug] [2025-11-05T21:24:59.193Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firebasedataconnect.googleapis.com:enable [omitted]
+[debug] [2025-11-05T21:24:59.259Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/sqladmin.googleapis.com:enable 200
+[debug] [2025-11-05T21:24:59.259Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/sqladmin.googleapis.com:enable [omitted]
+[debug] [2025-11-05T21:25:09.271Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:25:09.271Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:25:09.271Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/metrodoporto-989e2/locations/-/services [none]
+[debug] [2025-11-05T21:25:10.358Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/metrodoporto-989e2/locations/-/services 200
+[debug] [2025-11-05T21:25:10.359Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/metrodoporto-989e2/locations/-/services {}
+[warn] !  dataconnect: Cannot detect an existing app in the current directory. 
+[info] i  dataconnect: > npm create vite@latest web-app -- --template react --no-interactive 
+[debug] [2025-11-05T21:25:33.457Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:25:33.457Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:25:33.457Z] >>> [apiv2][query] GET https://firebasedataconnect.googleapis.com/v1/projects/metrodoporto-989e2/locations/us-east4/services/pages/schemas/main [none]
+[debug] [2025-11-05T21:25:34.099Z] <<< [apiv2][status] GET https://firebasedataconnect.googleapis.com/v1/projects/metrodoporto-989e2/locations/us-east4/services/pages/schemas/main 404
+[debug] [2025-11-05T21:25:34.099Z] <<< [apiv2][body] GET https://firebasedataconnect.googleapis.com/v1/projects/metrodoporto-989e2/locations/us-east4/services/pages/schemas/main {"error":{"code":404,"message":"Resource 'projects/metrodoporto-989e2/locations/us-east4/services/pages/schemas/main' was not found","status":"NOT_FOUND","details":[{"@type":"type.googleapis.com/google.rpc.ResourceInfo","resourceName":"projects/metrodoporto-989e2/locations/us-east4/services/pages/schemas/main"}]}}
+[info] +  Wrote dataconnect\dataconnect.yaml 
+[info] +  Wrote dataconnect\seed_data.gql 
+[info] +  Wrote dataconnect\schema\schema.gql 
+[info] +  Wrote dataconnect\example\connector.yaml 
+[info] +  Wrote dataconnect\example\queries.gql 
+[info] +  Wrote dataconnect\example\mutations.gql 
+[info] +  Wrote dataconnect\example\connector.yaml 
+[info] i  dataconnect: Installing the generated SDKs ... 
+[info] i  dataconnect: downloading dataconnect-emulator-2.16.0.exe... {"metadata":{"emulator":{"name":"dataconnect"},"message":"downloading dataconnect-emulator-2.16.0.exe..."}}
+[debug] [2025-11-05T21:25:34.150Z] >>> [apiv2][query] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-amd64-v2.16.0 
+[debug] [2025-11-05T21:25:34.465Z] <<< [apiv2][status] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-amd64-v2.16.0 200
+[debug] [2025-11-05T21:25:34.465Z] <<< [apiv2][body] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-amd64-v2.16.0 [stream]
+[debug] [2025-11-05T21:25:35.985Z] defaultcredentials: writing to file C:\Users\anaal\AppData\Roaming\firebase\anaalexandremartins_gmail_com_application_default_credentials.json
+[info] +  dataconnect: Installed generated SDKs for web-app (web) 
+[info] i  Visit https://firebase.google.com/docs/data-connect/web-sdk#react for more information on how to set up React Generated SDKs for Firebase Data Connect 
+[info] 
+=== Firestore Setup
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2025-11-05T21:25:59.458Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:25:59.458Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:25:59.459Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firestore.googleapis.com [none]
+[debug] [2025-11-05T21:25:59.459Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firestore.googleapis.com x-goog-quota-user=projects/metrodoporto-989e2
+[debug] [2025-11-05T21:26:00.310Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firestore.googleapis.com 200
+[debug] [2025-11-05T21:26:00.310Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firestore.googleapis.com [omitted]
+[warn] !  firestore: missing required API firestore.googleapis.com. Enabling now... 
+[debug] [2025-11-05T21:26:00.310Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:00.310Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:00.310Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firestore.googleapis.com:enable [none]
+[debug] [2025-11-05T21:26:00.310Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firestore.googleapis.com:enable x-goog-quota-user=projects/metrodoporto-989e2
+[debug] [2025-11-05T21:26:01.482Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firestore.googleapis.com:enable 200
+[debug] [2025-11-05T21:26:01.482Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/firestore.googleapis.com:enable [omitted]
+[debug] [2025-11-05T21:26:11.501Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:11.501Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:11.501Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/databases [none]
+[debug] [2025-11-05T21:26:12.049Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/databases 200
+[debug] [2025-11-05T21:26:12.049Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/databases {}
+[debug] [2025-11-05T21:26:12.049Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:12.049Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:12.049Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/locations [none]
+[debug] [2025-11-05T21:26:12.141Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/locations 200
+[debug] [2025-11-05T21:26:12.142Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/locations {"locations":[{"name":"projects/metrodoporto-989e2/locations/eur3","labels":{"appengine.googleapis.com/geo":"europe-west","cloud.googleapis.com/location":"eur3","cloud.googleapis.com/geo":"eur3"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"eur3","displayName":"Europe"},{"name":"projects/metrodoporto-989e2/locations/nam5","labels":{"appengine.googleapis.com/geo":"us-central","cloud.googleapis.com/location":"nam5","cloud.googleapis.com/geo":"nam5"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"nam5","displayName":"United States"},{"name":"projects/metrodoporto-989e2/locations/nam7","labels":{"cloud.googleapis.com/location":"nam7","cloud.googleapis.com/geo":"nam7"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"nam7","displayName":"United States"},{"name":"projects/metrodoporto-989e2/locations/africa-south1","labels":{"cloud.googleapis.com/location":"africa-south1","cloud.googleapis.com/region":"africa-south1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"africa-south1","displayName":"Johannesburg"},{"name":"projects/metrodoporto-989e2/locations/asia-east1","labels":{"appengine.googleapis.com/region":"asia-east1","cloud.googleapis.com/location":"asia-east1","cloud.googleapis.com/region":"asia-east1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-east1","displayName":"Taiwan"},{"name":"projects/metrodoporto-989e2/locations/asia-east2","labels":{"appengine.googleapis.com/region":"asia-east2","cloud.googleapis.com/location":"asia-east2","cloud.googleapis.com/region":"asia-east2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-east2","displayName":"Hong Kong"},{"name":"projects/metrodoporto-989e2/locations/asia-northeast1","labels":{"appengine.googleapis.com/region":"asia-northeast1","cloud.googleapis.com/location":"asia-northeast1","cloud.googleapis.com/region":"asia-northeast1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-northeast1","displayName":"Tokyo"},{"name":"projects/metrodoporto-989e2/locations/asia-northeast2","labels":{"appengine.googleapis.com/region":"asia-northeast2","cloud.googleapis.com/location":"asia-northeast2","cloud.googleapis.com/region":"asia-northeast2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-northeast2","displayName":"Osaka"},{"name":"projects/metrodoporto-989e2/locations/asia-northeast3","labels":{"appengine.googleapis.com/region":"asia-northeast3","cloud.googleapis.com/location":"asia-northeast3","cloud.googleapis.com/region":"asia-northeast3"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-northeast3","displayName":"Seoul"},{"name":"projects/metrodoporto-989e2/locations/asia-south1","labels":{"appengine.googleapis.com/region":"asia-south1","cloud.googleapis.com/location":"asia-south1","cloud.googleapis.com/region":"asia-south1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-south1","displayName":"Mumbai"},{"name":"projects/metrodoporto-989e2/locations/asia-south2","labels":{"cloud.googleapis.com/location":"asia-south2","cloud.googleapis.com/region":"asia-south2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-south2","displayName":"Delhi"},{"name":"projects/metrodoporto-989e2/locations/asia-southeast1","labels":{"appengine.googleapis.com/region":"asia-southeast1","cloud.googleapis.com/location":"asia-southeast1","cloud.googleapis.com/region":"asia-southeast1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-southeast1","displayName":"Singapore"},{"name":"projects/metrodoporto-989e2/locations/asia-southeast2","labels":{"appengine.googleapis.com/region":"asia-southeast2","cloud.googleapis.com/location":"asia-southeast2","cloud.googleapis.com/region":"asia-southeast2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"asia-southeast2","displayName":"Jakarta"},{"name":"projects/metrodoporto-989e2/locations/australia-southeast1","labels":{"appengine.googleapis.com/region":"australia-southeast1","cloud.googleapis.com/location":"australia-southeast1","cloud.googleapis.com/region":"australia-southeast1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"australia-southeast1","displayName":"Sydney"},{"name":"projects/metrodoporto-989e2/locations/australia-southeast2","labels":{"cloud.googleapis.com/location":"australia-southeast2","cloud.googleapis.com/region":"australia-southeast2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"australia-southeast2","displayName":"Melbourne"},{"name":"projects/metrodoporto-989e2/locations/europe-central2","labels":{"appengine.googleapis.com/region":"europe-central2","cloud.googleapis.com/location":"europe-central2","cloud.googleapis.com/region":"europe-central2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-central2","displayName":"Warsaw"},{"name":"projects/metrodoporto-989e2/locations/europe-north1","labels":{"cloud.googleapis.com/location":"europe-north1","cloud.googleapis.com/region":"europe-north1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-north1","displayName":"Finland"},{"name":"projects/metrodoporto-989e2/locations/europe-north2","labels":{"cloud.googleapis.com/location":"europe-north2","cloud.googleapis.com/region":"europe-north2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-north2","displayName":"Stockholm"},{"name":"projects/metrodoporto-989e2/locations/europe-southwest1","labels":{"cloud.googleapis.com/location":"europe-southwest1","cloud.googleapis.com/region":"europe-southwest1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-southwest1","displayName":"Madrid"},{"name":"projects/metrodoporto-989e2/locations/europe-west1","labels":{"cloud.googleapis.com/location":"europe-west1","cloud.googleapis.com/region":"europe-west1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west1","displayName":"Belgium"},{"name":"projects/metrodoporto-989e2/locations/europe-west10","labels":{"cloud.googleapis.com/location":"europe-west10","cloud.googleapis.com/region":"europe-west10"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west10","displayName":"Berlin"},{"name":"projects/metrodoporto-989e2/locations/europe-west12","labels":{"cloud.googleapis.com/location":"europe-west12","cloud.googleapis.com/region":"europe-west12"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west12","displayName":"Turin"},{"name":"projects/metrodoporto-989e2/locations/europe-west2","labels":{"appengine.googleapis.com/region":"europe-west2","cloud.googleapis.com/location":"europe-west2","cloud.googleapis.com/region":"europe-west2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west2","displayName":"London"},{"name":"projects/metrodoporto-989e2/locations/europe-west3","labels":{"appengine.googleapis.com/region":"europe-west3","cloud.googleapis.com/location":"europe-west3","cloud.googleapis.com/region":"europe-west3"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west3","displayName":"Frankfurt"},{"name":"projects/metrodoporto-989e2/locations/europe-west4","labels":{"cloud.googleapis.com/location":"europe-west4","cloud.googleapis.com/region":"europe-west4"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west4","displayName":"Netherlands"},{"name":"projects/metrodoporto-989e2/locations/europe-west6","labels":{"appengine.googleapis.com/region":"europe-west6","cloud.googleapis.com/location":"europe-west6","cloud.googleapis.com/region":"europe-west6"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west6","displayName":"Zurich"},{"name":"projects/metrodoporto-989e2/locations/europe-west8","labels":{"cloud.googleapis.com/location":"europe-west8","cloud.googleapis.com/region":"europe-west8"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west8","displayName":"Milan"},{"name":"projects/metrodoporto-989e2/locations/europe-west9","labels":{"cloud.googleapis.com/location":"europe-west9","cloud.googleapis.com/region":"europe-west9"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"europe-west9","displayName":"Paris"},{"name":"projects/metrodoporto-989e2/locations/me-central1","labels":{"cloud.googleapis.com/location":"me-central1","cloud.googleapis.com/region":"me-central1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"me-central1","displayName":"Doha"},{"name":"projects/metrodoporto-989e2/locations/me-central2","labels":{"cloud.googleapis.com/location":"me-central2","cloud.googleapis.com/region":"me-central2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"me-central2","displayName":"Dammam"},{"name":"projects/metrodoporto-989e2/locations/me-west1","labels":{"cloud.googleapis.com/location":"me-west1","cloud.googleapis.com/region":"me-west1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"me-west1","displayName":"Tel Aviv"},{"name":"projects/metrodoporto-989e2/locations/northamerica-northeast1","labels":{"appengine.googleapis.com/region":"northamerica-northeast1","cloud.googleapis.com/location":"northamerica-northeast1","cloud.googleapis.com/region":"northamerica-northeast1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"northamerica-northeast1","displayName":"Montréal"},{"name":"projects/metrodoporto-989e2/locations/northamerica-northeast2","labels":{"cloud.googleapis.com/location":"northamerica-northeast2","cloud.googleapis.com/region":"northamerica-northeast2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"northamerica-northeast2","displayName":"Toronto"},{"name":"projects/metrodoporto-989e2/locations/northamerica-south1","labels":{"cloud.googleapis.com/location":"northamerica-south1","cloud.googleapis.com/region":"northamerica-south1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"northamerica-south1","displayName":"Mexico"},{"name":"projects/metrodoporto-989e2/locations/southamerica-east1","labels":{"appengine.googleapis.com/region":"southamerica-east1","cloud.googleapis.com/location":"southamerica-east1","cloud.googleapis.com/region":"southamerica-east1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"southamerica-east1","displayName":"São Paulo"},{"name":"projects/metrodoporto-989e2/locations/southamerica-west1","labels":{"cloud.googleapis.com/location":"southamerica-west1","cloud.googleapis.com/region":"southamerica-west1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"southamerica-west1","displayName":"Santiago"},{"name":"projects/metrodoporto-989e2/locations/us-central1","labels":{"cloud.googleapis.com/location":"us-central1","cloud.googleapis.com/region":"us-central1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-central1","displayName":"Iowa"},{"name":"projects/metrodoporto-989e2/locations/us-east1","labels":{"appengine.googleapis.com/region":"us-east1","cloud.googleapis.com/location":"us-east1","cloud.googleapis.com/region":"us-east1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-east1","displayName":"South Carolina"},{"name":"projects/metrodoporto-989e2/locations/us-east4","labels":{"appengine.googleapis.com/region":"us-east4","cloud.googleapis.com/location":"us-east4","cloud.googleapis.com/region":"us-east4"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-east4","displayName":"Northern Virginia"},{"name":"projects/metrodoporto-989e2/locations/us-east5","labels":{"cloud.googleapis.com/location":"us-east5","cloud.googleapis.com/region":"us-east5"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-east5","displayName":"Columbus"},{"name":"projects/metrodoporto-989e2/locations/us-south1","labels":{"cloud.googleapis.com/location":"us-south1","cloud.googleapis.com/region":"us-south1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-south1","displayName":"Dallas"},{"name":"projects/metrodoporto-989e2/locations/us-west1","labels":{"appengine.googleapis.com/region":"us-west1","cloud.googleapis.com/location":"us-west1","cloud.googleapis.com/region":"us-west1"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-west1","displayName":"Oregon"},{"name":"projects/metrodoporto-989e2/locations/us-west2","labels":{"appengine.googleapis.com/region":"us-west2","cloud.googleapis.com/location":"us-west2","cloud.googleapis.com/region":"us-west2"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-west2","displayName":"Los Angeles"},{"name":"projects/metrodoporto-989e2/locations/us-west3","labels":{"appengine.googleapis.com/region":"us-west3","cloud.googleapis.com/location":"us-west3","cloud.googleapis.com/region":"us-west3"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-west3","displayName":"Salt Lake City"},{"name":"projects/metrodoporto-989e2/locations/us-west4","labels":{"appengine.googleapis.com/region":"us-west4","cloud.googleapis.com/location":"us-west4","cloud.googleapis.com/region":"us-west4"},"metadata":{"@type":"type.googleapis.com/google.firestore.admin.v1.LocationMetadata"},"locationId":"us-west4","displayName":"Las Vegas"}]}
+[info] 
+[info] Firestore Security Rules allow you to define how and when to allow
+[info] requests. You can keep these rules in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-11-05T21:26:37.799Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:37.799Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:37.800Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/metrodoporto-989e2/releases pageSize=10&pageToken=
+[debug] [2025-11-05T21:26:38.601Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/metrodoporto-989e2/releases 200
+[debug] [2025-11-05T21:26:38.601Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/metrodoporto-989e2/releases {}
+[info] 
+[info] Firestore indexes allow you to perform complex queries while
+[info] maintaining performance that scales with the size of the result
+[info] set. You can keep index definitions in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-11-05T21:26:42.928Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:42.928Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:42.929Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:42.929Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:42.929Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2025-11-05T21:26:42.931Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2025-11-05T21:26:43.068Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/databases/(default)/collectionGroups/-/indexes 404
+[debug] [2025-11-05T21:26:43.068Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/databases/(default)/collectionGroups/-/indexes {"error":{"code":404,"message":"Project 'metrodoporto-989e2' or database '(default)' does not exist.","status":"NOT_FOUND"}}
+[info] +  Wrote firestore.rules 
+[info] +  Wrote firestore.indexes.json 
+[info] 
+=== Genkit Setup
+[debug] [2025-11-05T21:26:43.097Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 404
+[debug] [2025-11-05T21:26:43.097Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/metrodoporto-989e2/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"error":{"code":404,"message":"Project 'metrodoporto-989e2' or database '(default)' does not exist.","status":"NOT_FOUND"}}
+[debug] [2025-11-05T21:26:57.157Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-05T21:26:57.158Z] > authorizing via signed-in user (anaalexandremartins@gmail.com)
+[debug] [2025-11-05T21:26:57.158Z] [iam] checking project metrodoporto-989e2 for permissions ["firebase.projects.get"]
+[debug] [2025-11-05T21:26:57.159Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:57.159Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:57.159Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/metrodoporto-989e2:testIamPermissions [none]
+[debug] [2025-11-05T21:26:57.159Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/metrodoporto-989e2:testIamPermissions x-goog-quota-user=projects/metrodoporto-989e2
+[debug] [2025-11-05T21:26:57.159Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/metrodoporto-989e2:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-11-05T21:26:57.969Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/metrodoporto-989e2:testIamPermissions 200
+[debug] [2025-11-05T21:26:57.969Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/metrodoporto-989e2:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-11-05T21:26:57.970Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:57.970Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:57.971Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:57.971Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:57.971Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-11-05T21:26:57.971Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/metrodoporto-989e2
+[debug] [2025-11-05T21:26:57.974Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/runtimeconfig.googleapis.com [none]
+[debug] [2025-11-05T21:26:57.974Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/runtimeconfig.googleapis.com x-goog-quota-user=projects/metrodoporto-989e2
+[debug] [2025-11-05T21:26:58.990Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/runtimeconfig.googleapis.com 200
+[debug] [2025-11-05T21:26:58.991Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/runtimeconfig.googleapis.com [omitted]
+[debug] [2025-11-05T21:26:59.001Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/cloudfunctions.googleapis.com 200
+[debug] [2025-11-05T21:26:59.001Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-11-05T21:26:59.001Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:59.001Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:26:59.001Z] >>> [apiv2][query] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/cloudfunctions.googleapis.com:enable [none]
+[debug] [2025-11-05T21:26:59.001Z] >>> [apiv2][(partial)header] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/cloudfunctions.googleapis.com:enable x-goog-quota-user=projects/metrodoporto-989e2
+[debug] [2025-11-05T21:27:00.102Z] <<< [apiv2][status] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/cloudfunctions.googleapis.com:enable 200
+[debug] [2025-11-05T21:27:00.102Z] <<< [apiv2][body] POST https://serviceusage.googleapis.com/v1/projects/metrodoporto-989e2/services/cloudfunctions.googleapis.com:enable [omitted]
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[info] +  Wrote functions/package.json 
+[info] +  Wrote functions/.eslintrc.js 
+[info] +  Wrote functions/tsconfig.dev.json 
+[info] +  Wrote functions/tsconfig.json 
+[info] +  Wrote functions/src/index.ts 
+[info] +  Wrote functions/.gitignore 
+[info] 
+[info] i  genkit: Installing Genkit CLI version 1.22.0
+ 
+[info] i  genkit: Installing NPM packages for genkit 
+[info] +  genkit: Successfully installed NPM packages 
+[info] i  genkit: Updating tsconfig.json 
+[info] +  genkit: Successfully updated tsconfig.json 
+[info] i  genkit: Updating package.json 
+[info] +  genkit: Successfully updated package.json 
+[info] Telemetry data can be used to monitor and gain insights into your AI features. There may be a cost associated with using this feature. See https://firebase.google.com/docs/genkit/observability/telemetry-collection.
+[info] i  genkit: Generating sample file 
+[info] +  genkit: Successfully generated sample file (src/genkit-sample.ts) 
+[info] 
+[info] 
+Login to Google Cloud using:
+[info]     gcloud auth application-default login --project metrodoporto-989e2
+
+[info] Then start the Genkit developer experience by running:
+[info]     cd functions && npm run genkit:start
+[info] 
+=== Functions Setup
+[debug] [2025-11-05T21:29:30.665Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-05T21:29:30.666Z] > authorizing via signed-in user (anaalexandremartins@gmail.com)
+[debug] [2025-11-05T21:29:30.666Z] [iam] checking project metrodoporto-989e2 for permissions ["firebase.projects.get"]
+[debug] [2025-11-05T21:29:30.666Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:29:30.666Z] Checked if tokens are valid: true, expires at: 1762381272742
+[debug] [2025-11-05T21:29:30.666Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/metrodoporto-989e2:testIamPermissions [none]
+[debug] [2025-11-05T21:29:30.666Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/metrodoporto-989e2:testIamPermissions x-goog-quota-user=projects/metrodoporto-989e2
+[debug] [2025-11-05T21:29:30.666Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/metrodoporto-989e2:testIamPermissions {"permissions":["firebase.projects.get"]}
+[debug] [2025-11-05T21:29:30.936Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/metrodoporto-989e2:testIamPermissions 200
+[debug] [2025-11-05T21:29:30.936Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/metrodoporto-989e2:testIamPermissions {"permissions":["firebase.projects.get"]}
+[info] 
+Detected existing codebase(s): default
+
+[info] Let's create a new codebase for your functions.
+[info] A directory corresponding to the codebase will be created in your project
+[info] with sample code pre-configured.
+
+[info] See https://firebase.google.com/docs/functions/organize-functions for
+[info] more information on organizing your functions using codebases.
+
+[info] Functions can be deployed with firebase deploy.
+
+[info] +  Wrote metroptpbd/requirements.txt 
+[info] +  Wrote metroptpbd/.gitignore 
+[info] +  Wrote metroptpbd/main.py 
+[debug] [2025-11-05T21:30:23.039Z] Running command with virtualenv: command="C:\pages\metroptpbd\venv\Scripts\activate.bat", args=["","&&","pip3","install","--upgrade","pip"]
+[debug] [2025-11-05T21:30:23.224Z] Error: spawn "C:\pages\metroptpbd\venv\Scripts\activate.bat" ENOENT
+    at notFoundError (C:\Users\anaal\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\cross-spawn\lib\enoent.js:6:26)
+    at verifyENOENT (C:\Users\anaal\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\cross-spawn\lib\enoent.js:40:16)
+    at cp.emit (C:\Users\anaal\AppData\Roaming\npm\node_modules\firebase-tools\node_modules\cross-spawn\lib\enoent.js:27:25)
+    at ChildProcess._handle.onexit (node:internal/child_process:293:12)
+    at Process.callbackTrampoline (node:internal/async_hooks:130:17)
+[error] 
+[error] Error: An unexpected error has occurred.
